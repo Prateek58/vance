@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Open Tech Positions & Career Opportunities | Vance IT Solutions',
+  title: 'Open Tech Positions & Career Opportunities | Vance IT Solutions ',
   description: 'Explore premier enterprise technology contract and direct-hire opportunities. Senior Cloud, DevOps, AI/LLM, Full-Stack, and Financial Systems roles.',
   openGraph: {
     title: 'Open Tech Positions & Career Opportunities | Vance IT Solutions',

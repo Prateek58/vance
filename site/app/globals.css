@@ -20,7 +20,11 @@ body {
   overflow-x: hidden;
 }
 
-a, button, [role="button"], select, label[for] {
+a,
+button,
+[role="button"],
+select,
+label[for] {
   cursor: pointer;
 }
 
@@ -28,6 +32,7 @@ a, button, [role="button"], select, label[for] {
   0% {
     transform: translateX(0%);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -175,4 +180,3 @@ a, button, [role="button"], select, label[for] {
   color: #9ca3af;
   font-style: italic;
 }
-
